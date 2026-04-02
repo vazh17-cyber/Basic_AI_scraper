@@ -1,0 +1,6 @@
+podman run -d \
+  --name scrapping_tool \
+  -p 8501:8501 \
+  -e OLLAMA_BASE_URL=http://host.containers.internal:11434 \
+  --restart unless-stopped \
+  ai_scraper
